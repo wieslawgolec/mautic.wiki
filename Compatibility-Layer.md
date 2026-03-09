@@ -40,4 +40,4 @@ Minimal PHP code changes (~30 LOC + migration)
 All unit tests pass without minimal modifications
 No performance penalty (native PG functions are fast)
 
-Related: Query Portability
+Related: [Query Portability](Query-Portability)
