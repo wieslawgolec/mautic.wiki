@@ -38,4 +38,4 @@ INTERVAL 1 DAY
 
 Goal: future queries should work on both platforms without if ($this->isPostgreSQL()) blocks.
 
-See also: Compatibility Layer
+See also: [Compatibility Layer](Compatibility-Layer)
