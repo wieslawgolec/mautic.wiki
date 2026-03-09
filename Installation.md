@@ -6,7 +6,7 @@ PostgreSQL support is being added to Mautic 7 using the **almost-native** approa
 
 - PostgreSQL **16+** (recommended: 18)
 - PHP extension: `pdo_pgsql`
-- PHP version: 8.2+ (as per Mautic 7 requirements; recommended: 8.5)
+- PHP version: 8.2+ (as per Mautic 7 requirements; recommended: 8.4 for Mautic 7.0 and 8.5 for Mautic 7.1+)
 - Database user privileges during installation:
   - Must be able to run `CREATE FUNCTION` and `CREATE OPERATOR`
   - This is needed once during install/upgrade to create compatibility shims
