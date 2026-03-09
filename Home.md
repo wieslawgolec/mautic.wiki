@@ -23,6 +23,6 @@ Feel free to browse or link to specific pages.
 Last major update: March 2026
 
 Quick links:
-- [PostgreSQL Installation](PostgreSQL-Support/Installation)
-- [Compatibility Layer Explained](PostgreSQL-Support/Compatibility-Layer)
-- [Query Portability Rules](PostgreSQL-Support/Query-Portability)
+- [PostgreSQL Installation](Installation)
+- [Compatibility Layer Explained](Compatibility Layer)
+- [Query Portability Rules](Query Portability)
