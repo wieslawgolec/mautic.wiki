@@ -30,3 +30,17 @@ Most self-hosted setups, DigitalOcean, AWS RDS, etc. allow this. Some managed se
 ```bash
 php bin/console doctrine:schema:validate
 php bin/console mautic:segments:rebuild --no-interaction  # test a heavy query
+```
+
+## Troubleshooting
+
+Insufficient privileges for CREATE FUNCTION: Use a database user with sufficient rights or a different hosting provider. Shims are created only once.
+Connection issues: Check firewall, pg_hba.conf, SSL (sslmode=require on some hosts), and credentials.
+PHP 8.5 driver issues: A patch (doctrine-dbal-pgsql-php85-driver.patch) is applied automatically via Composer.
+Index/Platform issues: Handled by doctrine-dbal-pgsql-platform-indexes.patch.
+
+## See also:
+
+Compatibility & Platform Abstraction
+Query Portability
+DatabasePlatform Helpers
