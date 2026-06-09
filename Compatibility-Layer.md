@@ -1,5 +1,3 @@
-# Compatibility & Platform Abstraction
-
 **Goal:** Near-zero query changes for existing code while supporting PostgreSQL alongside MySQL/MariaDB.
 
 ## Approach
