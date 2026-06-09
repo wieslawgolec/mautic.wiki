@@ -1,5 +1,3 @@
-# Refactored Migrations for PostgreSQL
-
 All core Doctrine migrations have been updated to be **cross-platform**.
 
 ## What was changed
