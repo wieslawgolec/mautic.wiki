@@ -15,14 +15,21 @@ All GitHub Actions jobs are green:
 - PHPUnit 8.3 + mariadb:11.4
 - PHPUnit 8.4 + mysql:8.4
 - PHPUnit 8.4 + mysql:9.2
+- PHPUnit 8.5 + mysql:8.4
+- PHPUnit 8.5 + mysql:9.2
 - PHPUnit 8.4 + mariadb:10.11
 - PHPUnit 8.4 + mariadb:11.4
+- PHPUnit 8.5 + mariadb:10.11
+- PHPUnit 8.5 + mariadb:11.4
 - PHPUnit 8.2 + postgres:16
 - PHPUnit 8.2 + postgres:18
 - PHPUnit 8.3 + postgres:16
 - PHPUnit 8.3 + postgres:18
 - PHPUnit 8.4 + postgres:16
 - PHPUnit 8.4 + postgres:18
+- PHPUnit 8.5 + postgres:16
+- PHPUnit 8.5 + postgres:18
+
 
 ### Other CI Jobs (all passing)
 - e2e-tests
@@ -64,8 +71,8 @@ No errors or failures on PostgreSQL — the compatibility layer, refactored migr
 - MySQL-specific syntax replaced with portable SQL where possible  
 - Explicit ORDER BY added in tests/queries where order mattered  
 - Test isolation improved (no duplicate tables, proper transaction handling)  
-- GitHub Actions matrix expanded to cover PostgreSQL 16 & 18 across PHP 8.2–8.4
+- GitHub Actions matrix expanded to cover PostgreSQL 16 & 18 across PHP 8.2–8.5
 
-Related: main PR [#15926](https://github.com/mautic/mautic/pull/15926) (Reintroducing PostgreSQL Database Support in Mautic 7.x)
+**Related:** main PR [#15926](https://github.com/mautic/mautic/pull/15926) (Reintroducing PostgreSQL Database Support in Mautic 7.x)
 
-Next: focus on docs updates and final polish.
+**Next:** focus on docs updates and final polish.
