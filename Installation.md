@@ -1,5 +1,3 @@
-# PostgreSQL Installation
-
 PostgreSQL support in this fork maintains full compatibility with existing MySQL/MariaDB installations.
 
 ## Easiest Option: Release Packages
