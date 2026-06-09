@@ -1,7 +1,3 @@
-# Configuration Settings – Modern / Corrected Info
-
-(The official docs still show many old defaults and missing new options)
-
 ## Important updated settings (app/config/local.php or .env)
 
 - `mailer_from_name` / `mailer_from_email` – still required
