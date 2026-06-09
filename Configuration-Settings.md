@@ -43,6 +43,6 @@ MAUTIC_MESSENGER_DSN_EMAIL=...
 
 **See also:**
 * [PostgreSQL Installation](Installation)
-* [Compatibility & Platform Abstraction](Compatibility-Platform)
+* [Compatibility & Platform Abstraction](Compatibility-Layer)
 
 **Last major update:** June 2026
