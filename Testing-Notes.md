@@ -1,5 +1,3 @@
-# PostgreSQL Testing Notes
-
 ## Current Status: All Tests Passing!
 
 As of March 2026, the full test suite **passes completely** on PostgreSQL (and remains green on MySQL/MariaDB variants).
