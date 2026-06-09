@@ -1,28 +1,20 @@
 # Home
 
-This is my personal, up-to-date documentation space for working on **Mautic 7 PostgreSQL support** and fixing outdated parts of the official documentation.
+This wiki documents **Mautic 7.x PostgreSQL support** (reintroduced via minimal compatibility layer + platform abstraction).
 
-Official Mautic docs (user & developer) are quite outdated in several areas — especially around modern versions (5.x → 7.x), plugin development, API changes, testing, and now database support.  
-This wiki serves as:
-- My working notes during development
-- Accurate, current documentation especially for PostgreSQL
-- Source material for future PRs to official user-documentation and developer-documentation repos
+**Current status (as of June 2026):**  
+Testing branch (`7.x-postgresql`). 
+Core functionality + installer work. 
+Extensive `DatabasePlatform` helpers handle differences. 
+Official integration progressing.
 
 ## Main sections
-
-- **PostgreSQL Support**  
-  Everything related to bringing PostgreSQL into Mautic 7 core (almost-native approach)
-
-- **Outdated Official Docs Updates**  
-  Corrections, modern explanations, and missing pieces for sections that are no longer accurate
-
-- **Contributing**  
-  How this wiki will eventually feed back into official docs
-
-Feel free to browse or link to specific pages.  
-Last major update: March 2026
+- **PostgreSQL Support** — Installation, compatibility, query rules, platform abstraction.
+- **Outdated Official Docs Updates**
+- **Contributing**
 
 Quick links:
-- [PostgreSQL Installation](Installation)
-- [Compatibility Layer Explained](Compatibility-Layer)
-- [Query Portability Rules](Query-Portability)
+* [PostgreSQL Installation](wiki/Installation)
+* [Compatibility & Platform Abstraction](wiki/Compatibility-Layer)
+* [Query Portability](wiki/Query-Portability)
+* [DatabasePlatform Helpers](wiki/DatabasePlatform)
