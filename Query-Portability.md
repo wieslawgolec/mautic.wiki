@@ -1,5 +1,3 @@
-# Query Portability
-
 Mautic 7 aims for **minimal code changes** when running on PostgreSQL. Most DQL and raw queries work unchanged thanks to the compatibility layer.
 
 ## Best Practices
