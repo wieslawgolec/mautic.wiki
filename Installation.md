@@ -41,6 +41,6 @@ php bin/console mautic:segments:rebuild --no-interaction  # test a heavy query
 
 ## See also:
 
-* [Compatibility & Platform Abstraction](wiki/Compatibility-Layer)
-* [Query Portability](wiki/Query-Portability)
-* [DatabasePlatform Helpers](wiki/DatabasePlatform)
+* [Compatibility & Platform Abstraction](Compatibility-Layer)
+* [Query Portability](Query-Portability)
+* [DatabasePlatform Helpers](DatabasePlatform)
