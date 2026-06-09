@@ -1,5 +1,3 @@
-# DatabasePlatform Helpers
-
 `Mautic\CoreBundle\Doctrine\DatabasePlatform` is the central class abstracting differences between MySQL/MariaDB and PostgreSQL.
 
 ## Platform Detection
