@@ -11,4 +11,4 @@
 - Doctrine platform extensions & migration decorators.
 - Compatibility migration runs once during install/upgrade.
 
-**Benefits:** ~99% of DQL/raw queries unchanged. Tests mostly pass with minor updates.
+**Benefits:** ~99% of DQL/raw queries unchanged. Tests pass with minor updates.
