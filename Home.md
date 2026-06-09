@@ -1,5 +1,3 @@
-# Home
-
 This wiki documents **Mautic 7.x PostgreSQL support** (reintroduced via compatibility layer + platform abstraction on top of official Mautic).
 
 **Current status (as of June 2026):**  
