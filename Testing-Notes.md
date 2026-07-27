@@ -73,7 +73,7 @@ No errors or failures on PostgreSQL — the compatibility layer, refactored migr
 - MySQL-specific syntax replaced with portable SQL where possible  
 - Explicit ORDER BY added in tests/queries where order mattered  
 - Test isolation improved (no duplicate tables, proper transaction handling)  
-- GitHub Actions matrix expanded to cover PostgreSQL 16 & 18 across PHP 8.2–8.5
+- GitHub Actions matrix expanded to cover PostgreSQL 16 & 18 across PHP 8.2–8.5 (including experimental versions of PHP8.6, MySQL 9.7, MariaDB13.0 and PostgreSQL 19)
 
 **Related:** main PR [#15926](https://github.com/mautic/mautic/pull/15926) (Reintroducing PostgreSQL Database Support in Mautic 7.x)
 
