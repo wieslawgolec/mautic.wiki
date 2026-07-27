@@ -5,33 +5,33 @@ As of March 2026, the full test suite **passes completely** on PostgreSQL (and r
 All GitHub Actions jobs are green:
 
 ### PHPUnit Matrix (multiple PHP + DB versions)
-- PHPUnit 8.2 + mysql:8.4
-- PHPUnit 8.2 + mysql:9.2
-- PHPUnit 8.2 + mariadb:10.11
-- PHPUnit 8.2 + mariadb:11.4
-- PHPUnit 8.3 + mysql:8.4
-- PHPUnit 8.3 + mysql:9.2
-- PHPUnit 8.3 + mariadb:10.11
-- PHPUnit 8.3 + mariadb:11.4
-- PHPUnit 8.4 + mysql:8.4
-- PHPUnit 8.4 + mysql:9.2
-- PHPUnit 8.5 + mysql:8.4
-- PHPUnit 8.5 + mysql:9.2
-- PHPUnit 8.6 + mysql:9.7        (since 27th July 2026 using dev version of PHP)
-- PHPUnit 8.4 + mariadb:10.11
-- PHPUnit 8.4 + mariadb:11.4
-- PHPUnit 8.5 + mariadb:10.11
-- PHPUnit 8.5 + mariadb:11.4
-- PHPUnit 8.6 + mariadb:13.0rc   (since 27th July 2026 using dev version of PHP)
-- PHPUnit 8.2 + postgres:16
-- PHPUnit 8.2 + postgres:18
-- PHPUnit 8.3 + postgres:16
-- PHPUnit 8.3 + postgres:18
-- PHPUnit 8.4 + postgres:16
-- PHPUnit 8.4 + postgres:18
-- PHPUnit 8.5 + postgres:16
-- PHPUnit 8.5 + postgres:18
-- PHPUnit 8.6 + postgres:19beta2 (since 27th July 2026 using dev version of PHP)
+- PHP:8.2 + mysql:8.4
+- PHP:8.2 + mysql:9.2
+- PHP:8.2 + mariadb:10.11
+- PHP:8.2 + mariadb:11.4
+- PHP:8.3 + mysql:8.4
+- PHP:8.3 + mysql:9.2
+- PHP:8.3 + mariadb:10.11
+- PHP:8.3 + mariadb:11.4
+- PHP:8.4 + mysql:8.4
+- PHP:8.4 + mysql:9.2
+- PHP:8.5 + mysql:8.4
+- PHP:8.5 + mysql:9.2
+- PHP:8.6 + mysql:9.7        (since 27th July 2026 using dev version of PHP)
+- PHP:8.4 + mariadb:10.11
+- PHP:8.4 + mariadb:11.4
+- PHP:8.5 + mariadb:10.11
+- PHP:8.5 + mariadb:11.4
+- PHP:8.6 + mariadb:13.0rc   (since 27th July 2026 using dev version of PHP)
+- PHP:8.2 + postgres:16
+- PHP:8.2 + postgres:18
+- PHP:8.3 + postgres:16
+- PHP:8.3 + postgres:18
+- PHP:8.4 + postgres:16
+- PHP:8.4 + postgres:18
+- PHP:8.5 + postgres:16
+- PHP:8.5 + postgres:18
+- PHP:8.6 + postgres:19beta2 (since 27th July 2026 using dev version of PHP)
 
 ### Other CI Jobs (all passing)
 - e2e-tests
