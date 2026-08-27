@@ -53,4 +53,4 @@ Test both databases in parallel if needed
 - [Compatibility & Platform Abstraction](Compatibility-Layer)
 - [Query Portability](Query-Portability)
 - [DatabasePlatform Helpers](DatabasePlatform)
-- [PHP 8.6 Support](PHP86-Support)
+- [PHP 8.6 Support](PHP-8.6-Support)
