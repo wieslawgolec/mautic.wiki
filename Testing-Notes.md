@@ -17,12 +17,12 @@ All GitHub Actions jobs are green:
 - PHP:8.4 + mysql:9.2
 - PHP:8.5 + mysql:8.4
 - PHP:8.5 + mysql:9.2
-- PHP:8.6 + mysql:9.7        (since 27th July 2026 using dev version of PHP)
+- PHP:8.6 + mysql:26.7        (since 27th August 2026 using dev/nigthly build of PHP)
 - PHP:8.4 + mariadb:10.11
 - PHP:8.4 + mariadb:11.4
 - PHP:8.5 + mariadb:10.11
 - PHP:8.5 + mariadb:11.4
-- PHP:8.6 + mariadb:13.0rc   (since 27th July 2026 using dev version of PHP)
+- PHP:8.6 + mariadb:13.0rc   (since 27th July 2026 using dev/nigthly build of PHP)
 - PHP:8.2 + postgres:16
 - PHP:8.2 + postgres:18
 - PHP:8.3 + postgres:16
@@ -31,7 +31,7 @@ All GitHub Actions jobs are green:
 - PHP:8.4 + postgres:18
 - PHP:8.5 + postgres:16
 - PHP:8.5 + postgres:18
-- PHP:8.6 + postgres:19beta2 (since 27th July 2026 using dev version of PHP)
+- PHP:8.6 + postgres:19beta3 (since 27th August 2026 using dev/nigthly version of PHP)
 
 ### Other CI Jobs (all passing)
 - e2e-tests
@@ -73,7 +73,7 @@ No errors or failures on PostgreSQL — the compatibility layer, refactored migr
 - MySQL-specific syntax replaced with portable SQL where possible  
 - Explicit ORDER BY added in tests/queries where order mattered  
 - Test isolation improved (no duplicate tables, proper transaction handling)  
-- GitHub Actions matrix expanded to cover PostgreSQL 16 & 18 across PHP 8.2–8.5 + experimental versions of PHP8.6, MySQL 9.7, MariaDB13.0 and PostgreSQL 19
+- GitHub Actions matrix expanded to cover PostgreSQL 16 & 18 across PHP 8.2–8.5 + experimental dev/nightly build of PHP8.6 with latest databases: MySQL 26.7, MariaDB13.0 RC and PostgreSQL 19 Beta3
 
 **Related:** main PR [#15926](https://github.com/mautic/mautic/pull/15926) (Reintroducing PostgreSQL Database Support in Mautic 7.x)
 
