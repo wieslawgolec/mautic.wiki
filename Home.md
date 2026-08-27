@@ -37,7 +37,7 @@ Then use the web installer (PostgreSQL option) or CLI setup.
 - [Compatibility & Platform Abstraction](Compatibility-Layer)
 - [Query Portability](Query-Portability)
 - [DatabasePlatform Helpers](DatabasePlatform)
-- [PHP 8.6 Support](PHP-86-Support)
+- [PHP 8.6 Support](PHP-8.6-Support)
 
 ## Contributing
 
