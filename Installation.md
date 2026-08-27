@@ -9,13 +9,14 @@ PostgreSQL support in this fork maintains full compatibility with existing MySQL
 ## Manual Installation (from source)
 
 ### System Requirements
-- **PostgreSQL**: 16+ (17 or 18 recommended)
-- **PHP**: 8.2+ (8.4+ recommended) with `pdo_pgsql` extension
+- **PostgreSQL**: 16+ (18 recommended and 19 experimental supported)
+- **PHP**: 8.2+ (8.5 recommended and 8.6 experimental supported) with `pdo_pgsql` extension
 - Database user needs `CREATE FUNCTION` / `CREATE OPERATOR` privileges for the one-time compatibility migration
 
 ### Steps
 1. `git clone -b 7.x-postgresql https://github.com/wieslawgolec/mautic.git`
 2. `composer install --no-dev`
+(On PHP 8.6 you need `--ignore-platform-reqs` until the platform constraint is updated.)
 3. Run the web installer:
    - Choose **PostgreSQL**
    - Use DSN format: `pgsql://user:pass@host:5432/dbname?serverVersion=17`
@@ -43,7 +44,7 @@ Test both databases in parallel if needed
 ### Troubleshooting
 
 * **CREATE FUNCTION permission:** Grant rights to the DB user or use a provider that allows it (most VPS / RDS do).
-* **PHP 8.5+:** Patches are applied automatically via Composer.
+* **PHP 8.5+ / 8.6:** Patches are applied automatically via Composer.
 * **Connection errors:** Check `pg_hba.conf`, port 5432, and SSL settings (`?sslmode=require`).
 * Shims run only once during initial setup/upgrade.
 
@@ -52,3 +53,4 @@ Test both databases in parallel if needed
 - [Compatibility & Platform Abstraction](Compatibility-Layer)
 - [Query Portability](Query-Portability)
 - [DatabasePlatform Helpers](DatabasePlatform)
+- [PHP 8.6 Support](PHP86-Support)
