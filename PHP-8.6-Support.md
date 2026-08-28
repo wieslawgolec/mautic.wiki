@@ -21,7 +21,7 @@ symfony/form | symfony-form-spl-object-id.patch | Same
 symfony/http-foundation | symfony-http-foundation-create-sid.patch | Add missing create_sid() in abstract session handler
 symfony/validator | symfony-validator-spl-object-id.patch | Replace deprecated spl_object_hash() → spl_object_id()
 
-Most of the `spl_object_hash()` → `spl_object_id()` patches address the deprecation that became more visible / stricter in PHP 8.6.
+Most of the `spl_object_hash()` → `spl_object_id()` patches address the deprecation that became visible / stricter in PHP 8.6.
 
 ## Installing PHP 8.6 (easiest methods)
 The simplest way to get a working PHP 8.6 build right now is via Shivam Mathur’s tools:
