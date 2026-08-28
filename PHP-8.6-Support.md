@@ -1,6 +1,6 @@
 # Experimental / Pre-release
 This fork adds **early PHP 8.6 support** so Mautic 7.x can run on the current PHP 8.6 development builds (alphas, betas, nightlies) **before** the official GA release.
-As of late August 2026, PHP 8.6 is in the beta phase (8.6.0beta2). Official Mautic upstream currently targets up to PHP 8.5. This fork makes the codebase runnable on 8.6 by applying a series of Composer patches that silence or fix the deprecations and small incompatibilities introduced in the 8.6 engine.
+As of late August 2026, PHP 8.6 is in the beta phase (8.6.0beta2). Official Mautic upstream currently targets up to PHP 8.5. This fork makes the codebase runnable on 8.6 by applying a series of Composer patches that fix the deprecations and small incompatibilities introduced in the 8.6 engine.
 ## How it works
 All patches are applied automatically by Composer thanks to the `cweagans/composer-patches` plugin.
 
