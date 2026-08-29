@@ -46,7 +46,7 @@ All required patches will be applied automatically.
 
 ### Status & caveats
 
-* Support is **experimental**. CI runs the PHP 8.6 matrix with `continue-on-error: true`.
+* Support is **experimental**. CI runs the PHP 8.6.0-dev (nightly snapshot) matrix.
 * Not recommended for production until PHP 8.6 reaches GA and the patches can be removed (or upstreamed).
 * The same patches also improve the PHP 8.5 experience.
 
