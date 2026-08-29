@@ -38,7 +38,7 @@ curl -sSLO https://github.com/shivammathur/php-builder/releases/latest/download/
 chmod +x install.sh
 ./install.sh 8.6
 ```
-After installing PHP 8.6, run:
+After installing PHP 8.6, to install mautic run:
 ```bash
 composer install --no-dev --ignore-platform-reqs
 ```
