@@ -2,7 +2,7 @@ PostgreSQL support in this fork maintains full compatibility with existing MySQL
 
 ## Easiest Option: Release Packages
 1. Go to [Releases](https://github.com/wieslawgolec/mautic/releases).
-2. Download the latest `7.x-postgresql` zip package (e.g. `mautic-7.2.0-postgresql-rc.zip`).
+2. Download the latest `7.x-postgresql` zip package (e.g. `mautic-7.2.1-postgresql.zip`).
 3. Extract to your web root.
 4. Run the web installer and select **PostgreSQL** as the database type.
 
