@@ -9,7 +9,7 @@ Testing / pre-release stage on branch `7.x-postgresql`. Core functionality, inst
 
 ### Easiest: Release Packages (recommended)
 1. Go to [Releases](https://github.com/wieslawgolec/mautic/releases).
-2. Download the latest `7.x-postgresql` package (e.g. `7.2.0-postgresql`).
+2. Download the latest `7.x-postgresql` package (e.g. `7.2.1-postgresql`).
 3. Extract to your web server and run the installer → select **PostgreSQL**.
 
 ### From Source
