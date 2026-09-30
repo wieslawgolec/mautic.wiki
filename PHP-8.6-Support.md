@@ -5,11 +5,10 @@ As of late August 2026, PHP 8.6 is in the [beta phase](https://php.watch/version
 All patches are applied automatically by Composer thanks to the `cweagans/composer-patches` plugin.
 
 They live in the `patches/` directory and are declared in `composer.json` under `extra.patches`.
-Key patches related to PHP 8.6 (and some that also help with PHP 8.5):
+Key patches related to PHP 8.6 (and some that also help with PostgreSQL):
 Package | Patch | Purpose
 -- | -- | --
-doctrine/dbal | doctrine-dbal-pgsql-php85-driver.patch | PDO PgSQL driver compatibility (PHP 8.5+)
-doctrine/dbal | doctrine-dbal-pgsql-platform-indexes.patch | PostgreSQL platform indexes query for modern PG
+doctrine/dbal | doctrine-dbal-3.7.3-pgsql.patch | Index introspection (DBAL 4.x back-port for 3.7.3) + PHP 8.4+ PDO driver
 doctrine/doctrine-bundle | doctrine-bundle-spl-object-id.patch | Replace deprecated spl_object_hash() → spl_object_id()
 doctrine/persistence | doctrine-persistence-spl-object-id.patch | Same
 javer/lightsaml | javer-lightsaml-spl-object-id.patch | Same
