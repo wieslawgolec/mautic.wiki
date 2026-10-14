@@ -1,9 +1,15 @@
 This wiki documents **PostgreSQL support in Mautic 7.x** (reintroduced via a minimal compatibility layer + platform abstraction). The fork maintains full backward compatibility with existing MySQL/MariaDB installations.
 
-**Current status (August 2026):**
+**Current status (October 2026):**
 Testing / pre-release stage on branch `7.x-postgresql`. Core functionality, installer, segments, campaigns, reports, and most plugins work on both PostgreSQL and MySQL/MariaDB. Automated tests run against both platforms.
 
 **Official upstream progress:** Proposal accepted. Draft PR [#15926](https://github.com/mautic/mautic/pull/15926) is open for review.
+
+### Goal
+
+Primarily maintained for personal use. I have been running this fork in production for almost a year (since the early 7.0 pre-stable releases), handling issues myself. Shared with the community to gather feedback that may help with potential future inclusion in Mautic core. Anyone who finds it useful is welcome to use it.
+
+My current production version has been running on **PHP 8.6.0** since the beta1 version and is daily sending **500k+ emails** (multiple campaigns running simultaneously) without any issues.
 
 ## Quick Start
 
@@ -50,5 +56,5 @@ Then use the web installer (PostgreSQL option) or CLI setup.
 ```Bash
 git clone https://github.com/wieslawgolec/mautic.wiki.git
 ```
-**Last major update:** August 2026
+**Last major update:** October 2026
 Feedback and testing reports are welcome — see [Releases](https://github.com/wieslawgolec/mautic/releases) and the upstream PR.
