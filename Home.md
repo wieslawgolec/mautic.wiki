@@ -1,6 +1,6 @@
 This wiki documents **PostgreSQL support in Mautic 7.x** (reintroduced via a minimal compatibility layer + platform abstraction). The fork maintains full backward compatibility with existing MySQL/MariaDB installations.
 
-**Current status (October 2026):**
+**Current status (as of 20th October 2026):**
 Testing / pre-release stage on branch `7.x-postgresql`. Core functionality, installer, segments, campaigns, reports, and most plugins work on both PostgreSQL and MySQL/MariaDB. Automated tests run against both platforms.
 
 **Official upstream progress:** Proposal accepted. Draft PR [#15926](https://github.com/mautic/mautic/pull/15926) is open for review.
@@ -58,5 +58,5 @@ Then use the web installer (PostgreSQL option) or CLI setup.
 ```Bash
 git clone https://github.com/wieslawgolec/mautic.wiki.git
 ```
-**Last major update:** October 2026
+**Last major update:** 20th October 2026
 Feedback and testing reports are welcome — see [Releases](https://github.com/wieslawgolec/mautic/releases) and the upstream PR.
