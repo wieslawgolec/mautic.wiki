@@ -32,10 +32,11 @@ Then use the web installer (PostgreSQL option) or CLI setup.
 * **Zero breaking changes** for MySQL/MariaDB users.
 * **Compatibility layer:** ~25 shim functions/operators on PostgreSQL (DATE_FORMAT, IFNULL, CONCAT_WS, etc.).
 * **Central abstraction:** `Mautic\CoreBundle\Doctrine\DatabasePlatform` with helpers for queries, dates, upserts, regex, etc.
-* **Patches:** Automatic via Composer (Doctrine DBAL adjustments, PHP 8.5/8.6 driver & deprecation fixes, indexes).
-* **Installer support:** Full web + CLI installer for PostgreSQL.
-* **Testing:** GitHub Actions with PostgreSQL service; all tests pass on both DBs.
-* **PHP 8.6 support (pre-release)**: Runs on current PHP 8.6 betas/nightlies.
+- **Patches:** Automatic via Composer (Doctrine DBAL adjustments, PHP 8.5/8.6/8.7 driver & deprecation fixes, indexes).
+- **Installer support:** Full web + CLI installer for PostgreSQL.
+- **Testing:** GitHub Actions with PostgreSQL service; all tests pass on both DBs.
+- **PHP 8.6 support (pre-release):** Runs on current PHP 8.6 RCs/nightlies.
+- **PHP 8.7 support (development only):** Experimental support for the live `master` branch (8.7.0-dev). Pre-alpha, no releases yet — internal testing only.
 
 ## Main Wiki Sections
 
@@ -44,6 +45,7 @@ Then use the web installer (PostgreSQL option) or CLI setup.
 - [Query Portability](Query-Portability)
 - [DatabasePlatform Helpers](DatabasePlatform)
 - [PHP 8.6 Support](PHP-8.6-Support)
+- [PHP 8.7 Support](PHP-8.7-Support)
 
 ## Contributing
 
