@@ -3,7 +3,7 @@
 This fork adds **very early PHP 8.7 support** so Mautic 7.x can be exercised against the current PHP master branch (8.7.0-dev).
 
 **Important:**  
-PHP 8.7 has **no official releases** yet (not even an alpha). It is pure development on the `master` branch of php-src. Builds can break or change behaviour at any time. **Use only for internal testing.** Do not use for staging, production, or any shared environment.
+PHP 8.7 has **[no official releases](https://php.watch/versions/8.7/releases)** yet (not even an alpha). It is pure development on the `master` branch of php-src. Builds can break or change behaviour at any time. **Use only for internal testing.** Do not use for staging, production, or any shared environment.
 
 As of mid-October 2026 the PHP 8.6 branch has been cut and `master` targets PHP 8.7. Official Mautic upstream still targets up to PHP 8.5. The same Composer patches that make 8.6 runnable also keep the codebase alive on 8.7-dev for the moment.
 
