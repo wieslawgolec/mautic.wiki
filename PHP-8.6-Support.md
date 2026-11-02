@@ -1,6 +1,6 @@
 # Pre-release
-This fork adds **early PHP 8.6 support** so Mautic 7.x can run on the current PHP 8.6 development builds (alphas, betas, nightlies) **before** the official GA release.
-As of late August 2026, PHP 8.6 is in the [beta phase](https://php.watch/versions/8.6/releases) (currently 8.6.0RC2). Official Mautic upstream currently targets up to PHP 8.5. This fork makes the codebase runnable on 8.6 by applying a series of Composer patches that fix the deprecations and small incompatibilities introduced in the 8.6 engine.
+This fork adds **early PHP 8.6 support** so Mautic 7.x can run on the current PHP 8.6 development builds (alphas, betas, rcs, nightlies) **before** the official GA release.
+As of early November 2026, PHP 8.6 is in the [release candidate phase](https://php.watch/versions/8.6/releases) (currently 8.6.0RC4). Official Mautic upstream currently targets up to PHP 8.5. This fork makes the codebase runnable on 8.6 by applying a series of Composer patches that fix the deprecations and small incompatibilities introduced in the 8.6 engine.
 ## How it works
 All patches are applied automatically by Composer thanks to the `cweagans/composer-patches` plugin.
 
@@ -14,7 +14,8 @@ doctrine/persistence | doctrine-persistence-spl-object-id.patch | Same
 javer/lightsaml | javer-lightsaml-spl-object-id.patch | Same
 jms/serializer-bundle | jms-serializer-bundle-spl-object-id.patch | Same
 klapaudius/oauth-server-bundle | klapaudius-oauth-server-bundle-lost-precision.patch | Precision-loss fix
-symfony/doctrine-bridge | symfony-doctrine-bridge-spl-object-id.patch | Replace deprecated spl_object_hash() → spl_object_id()
+opis/json-schema | opis-json-schema-spl-object-id.patch | Replace deprecated spl_object_hash() → spl_object_id()
+symfony/doctrine-bridge | symfony-doctrine-bridge-spl-object-id.patch | Same
 symfony/form | symfony-form-spl-object-id.patch | Same
 symfony/http-client | symfony-http-client-curl-writefunction-from-callback.patch | CURLOPT_WRITEFUNCTION set from callback
 symfony/validator | symfony-validator-spl-object-id.patch | Replace deprecated spl_object_hash() → spl_object_id()
