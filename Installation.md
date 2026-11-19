@@ -10,7 +10,7 @@ PostgreSQL support in this fork maintains full compatibility with existing MySQL
 
 ### System Requirements
 - **PostgreSQL**: 16+ (18 recommended and 19 experimental supported)
-* **PHP** : 8.2+ (8.5 recommended; 8.6 pre-release supported; 8.7.0-dev experimental / internal testing only) with pdo_pgsql extension
+* **PHP** : 8.2+ (8.5 recommended; 8.6 supported; 8.7.0-dev experimental / internal testing only) with pdo_pgsql extension
 - Database user needs `CREATE FUNCTION` / `CREATE OPERATOR` privileges for the one-time compatibility migration
 
 ### Steps
