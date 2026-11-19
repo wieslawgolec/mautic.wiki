@@ -1,4 +1,4 @@
-# Pre-release
+# Testing
 This fork adds **PHP 8.6 support** so Mautic 7.x can run on the PHP 8.6.
 Official Mautic upstream currently targets up to PHP 8.5. This fork makes the codebase runnable on 8.6 by applying a series of Composer patches that fix the deprecations and small incompatibilities introduced in the 8.6 engine.
 ## How it works
