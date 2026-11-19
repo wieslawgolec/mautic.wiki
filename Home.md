@@ -35,7 +35,7 @@ Then use the web installer (PostgreSQL option) or CLI setup.
 - **Patches:** Automatic via Composer (Doctrine DBAL adjustments, PHP 8.5/8.6/8.7 driver & deprecation fixes, indexes).
 - **Installer support:** Full web + CLI installer for PostgreSQL.
 - **Testing:** GitHub Actions with PostgreSQL service; all tests pass on both DBs.
-- **PHP 8.6 support (pre-release):** Runs on current PHP 8.6 RCs/nightlies.
+- **PHP 8.6 support:** Runs on current PHP 8.6.
 - **PHP 8.7 support (development only):** Experimental support for the live `master` branch (8.7.0-dev). Pre-alpha, no releases yet — internal testing only.
 
 ## Main Wiki Sections
