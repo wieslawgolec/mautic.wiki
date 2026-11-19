@@ -9,7 +9,7 @@ Testing / pre-release stage on branch `7.x-postgresql`. Core functionality, inst
 
 Primarily maintained for personal use. I have been running this fork in production for year+ (since the early 7.0 pre-stable releases), handling issues myself. Shared with the community to gather feedback that may help with potential future inclusion in Mautic core. Anyone who finds it useful is welcome to use it.
 
-My current production version has been running on **PHP 8.6.0** since the beta1 version (GA) and is daily sending **500k+ emails** (multiple campaigns running simultaneously) without any issues.
+My current production version has been running on **PHP 8.6** since the beta1 version (currently GA) and is daily sending **500k+ emails** (multiple campaigns running simultaneously) without any issues.
 
 ## Quick Start
 
