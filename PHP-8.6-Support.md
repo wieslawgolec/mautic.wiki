@@ -14,10 +14,7 @@ javer/lightsaml | javer-lightsaml-spl-object-id.patch | Same
 jms/serializer-bundle | jms-serializer-bundle-spl-object-id.patch | Same
 klapaudius/oauth-server-bundle | klapaudius-oauth-server-bundle-lost-precision.patch | Precision-loss fix
 opis/json-schema | opis-json-schema-spl-object-id.patch | Replace deprecated spl_object_hash() → spl_object_id()
-symfony/doctrine-bridge | symfony-doctrine-bridge-spl-object-id.patch | Same
 symfony/form | symfony-form-spl-object-id.patch | Same
-symfony/http-client | symfony-http-client-curl-writefunction-from-callback.patch | CURLOPT_WRITEFUNCTION set from callback
-symfony/validator | symfony-validator-spl-object-id.patch | Replace deprecated spl_object_hash() → spl_object_id()
 
 Most of the `spl_object_hash()` → `spl_object_id()` patches address the deprecation that became visible / stricter in PHP 8.6.
 
